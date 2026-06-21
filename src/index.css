@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Customized scrollbar design for the cinematic fluid website */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0A07;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2D1D16;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A373;
+}
+
+/* Keyframe Animations for the floating steam dash pattern on the SVG bottle cap */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0F0A07;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0F0A07;
+  color: #F5EBE0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

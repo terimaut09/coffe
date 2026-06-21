@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Lounge",
+  "description": "A premium, fully responsive coffee product landing page with GSAP ScrollTrigger animations, parallax effects, and glassmorphism cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
